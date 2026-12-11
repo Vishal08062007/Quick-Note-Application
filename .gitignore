@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+instance/
+# Keep the SQLite database out of Git; it is created automatically.
+notes.db
